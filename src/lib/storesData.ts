@@ -1383,9 +1383,14 @@ export function getStoreBySlug(slug: string): { store: Store; coupons: Coupon[] 
   if (deerrunAliases.includes(norm)) {
     return { store: DEERRUN_STORE, coupons: DEERRUN_COUPONS };
   }
-  const desktronicAliases = ["desktronic", "desktronic-uk", "desktronic-pl", "desktronicuk", "desktronicpl", "desktronic-de", "desktronic-eu"];
+  const desktronicPlAliases = ["desktronic-pl", "desktronicpl", "desktronic-poland", "desktronic-kod-rabatowy"];
+  if (desktronicPlAliases.includes(norm)) {
+    return { store: DESKTRONIC_PL_STORE, coupons: DESKTRONIC_PL_COUPONS };
+  }
+  const desktronicAliases = ["desktronic", "desktronic-uk", "desktronicuk", "desktronic-de", "desktronic-eu"];
   if (desktronicAliases.includes(norm)) {
-    return { store: DESKTRONIC_STORE, coupons: DESKTRONIC_COUPONS };
+    return { store: DESKTRONIC_PL_STORE, aliases: ["desktronic-pl", "desktronicpl", "desktronic-poland", "desktronic-kod-rabatowy"], coupons: DESKTRONIC_PL_COUPONS },
+  { store: DESKTRONIC_STORE, coupons: DESKTRONIC_COUPONS };
   }
   const tbsAliases = ["the-beard-struggle", "thebeardstruggle", "beard-struggle", "the-beard-struggle-us", "beardstruggle"];
   if (tbsAliases.includes(norm)) {
@@ -1721,7 +1726,7 @@ export const SECRET_CAMPAIGN_STORES: { store: Store; aliases: string[]; coupons?
   { store: IM8_STORE, aliases: ["im8-health-us", "im8", "im8health", "im8-health", "im8health-us"], coupons: IM8_COUPONS },
   { store: DC_HOUSE_STORE, aliases: ["dc-house-us", "dc-house", "dchouse", "dchouse-us", "dc-house-power"], coupons: DC_HOUSE_COUPONS },
   { store: DEERRUN_STORE, aliases: ["deerrun-us", "deerrun", "deerruntreadmill", "deer-run", "deerrun-fitness", "joyfit"], coupons: DEERRUN_COUPONS },
-  { store: DESKTRONIC_STORE, aliases: ["desktronic", "desktronic-uk", "desktronic-pl", "desktronicuk", "desktronicpl", "desktronic-de", "desktronic-eu"], coupons: DESKTRONIC_COUPONS },
+  { store: DESKTRONIC_STORE, aliases: ["desktronic", "desktronic-uk", "desktronicuk", "desktronic-de", "desktronic-eu"], coupons: DESKTRONIC_COUPONS },
   { store: THE_BEARD_STRUGGLE_STORE, aliases: ["the-beard-struggle", "thebeardstruggle", "beard-struggle", "the-beard-struggle-us", "beardstruggle"], coupons: THE_BEARD_STRUGGLE_COUPONS },
   { store: WARMNEST_STORE, aliases: ["warmnest-candle", "warmnest", "warmnestcandles", "warmnest-candles", "warmnestcandle"], coupons: WARMNEST_COUPONS },
   { store: PLATED_SKIN_STORE, aliases: ["plated-skin", "plated-skin-science", "plated", "buypated", "platedskinscience", "platedskin", "plated-skin-us"], coupons: PLATED_SKIN_COUPONS },
@@ -2672,3 +2677,81 @@ export const SUNGOLD_POWER_COUPONS: Coupon[] = [
 ];
 
 
+
+export const DESKTRONIC_PL_STORE: Store = {
+  id: "desktronic-pl",
+  name: "Desktronic PL",
+  slug: "desktronic-pl",
+  logo: "/logos/desktronic-pl.png",
+  website: "https://app.linkscircle.com/track?linkmid=48975857&linkaffid=96610225",
+  affiliate_url: "https://app.linkscircle.com/track?linkmid=48975857&linkaffid=96610225",
+  category: "Biurka Regulowane i Ergonomia Biura",
+  description: "Oficjalne kody rabatowe i promocje Desktronic Polska. Biurka elektryczne HomePro i HomeOne oraz ergonomiczne fotele biurowe.",
+  rating: 4.96,
+  reviews_count: 2480,
+  benefit: "20% Kod Rabatowy + Do 600 zł Zniżki i Darmowa Dostawa",
+  badge: "Top Marka w Polsce"
+};
+
+export const DESKTRONIC_PL_COUPONS: Coupon[] = [
+  {
+    id: "dtpl-pv-1",
+    code: "DESKDEAL",
+    discount: "20% OFF",
+    title: "20% Off Kod Rabatowy na Biurka i Fotele Desktronic",
+    description: "Zweryfikowany kod rabatowy 20% na biurka regulowane i akcesoria.",
+    is_verified: true,
+    is_auto_applied: false,
+    expiry_date: "2026-12-31",
+    affiliate_url: "https://app.linkscircle.com/track?linkmid=48975857&linkaffid=96610225",
+    store: DESKTRONIC_PL_STORE,
+    storeSlug: "desktronic-pl",
+    storeName: "Desktronic PL",
+    uses_count: 1940
+  },
+  {
+    id: "dtpl-pv-2",
+    code: "",
+    discount: "600 ZŁ OFF",
+    title: "Do 600 zł Rabatu na Zestawy Biurek HomePro i HomeOne",
+    description: "Automatyczna zniżka do 600 zł na zestawy biurek elektrycznych.",
+    is_verified: true,
+    is_auto_applied: true,
+    expiry_date: "2026-12-31",
+    affiliate_url: "https://app.linkscircle.com/track?linkmid=48975857&linkaffid=96610225",
+    store: DESKTRONIC_PL_STORE,
+    storeSlug: "desktronic-pl",
+    storeName: "Desktronic PL",
+    uses_count: 1320
+  },
+  {
+    id: "dtpl-pv-3",
+    code: "",
+    discount: "10% OFF",
+    title: "10% Rabatu na Pierwsze Zamówienie z Newsletterem",
+    description: "Odbierz 10% zniżki na pierwsze zamówienie w Desktronic PL.",
+    is_verified: true,
+    is_auto_applied: true,
+    expiry_date: "2026-12-31",
+    affiliate_url: "https://app.linkscircle.com/track?linkmid=48975857&linkaffid=96610225",
+    store: DESKTRONIC_PL_STORE,
+    storeSlug: "desktronic-pl",
+    storeName: "Desktronic PL",
+    uses_count: 890
+  },
+  {
+    id: "dtpl-pv-4",
+    code: "",
+    discount: "FREE SHIP",
+    title: "Darmowa Dostawa Kurierem w Całej Polsce",
+    description: "Bezpłatna wysyłka kurierska na wszystkie zamówienia w Polsce.",
+    is_verified: true,
+    is_auto_applied: true,
+    expiry_date: "2026-12-31",
+    affiliate_url: "https://app.linkscircle.com/track?linkmid=48975857&linkaffid=96610225",
+    store: DESKTRONIC_PL_STORE,
+    storeSlug: "desktronic-pl",
+    storeName: "Desktronic PL",
+    uses_count: 1650
+  }
+];

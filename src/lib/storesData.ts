@@ -1470,8 +1470,7 @@ export function getStoreBySlug(slug: string): { store: Store; coupons: Coupon[] 
   }
   const desktronicAliases = ["desktronic", "desktronic-uk", "desktronicuk", "desktronic-de", "desktronic-eu"];
   if (desktronicAliases.includes(norm)) {
-    return { store: DESKTRONIC_PL_STORE, aliases: ["desktronic-pl", "desktronicpl", "desktronic-poland", "desktronic-kod-rabatowy"], coupons: DESKTRONIC_PL_COUPONS },
-  { store: DESKTRONIC_STORE, coupons: DESKTRONIC_COUPONS };
+    return { store: DESKTRONIC_STORE, coupons: DESKTRONIC_COUPONS };
   }
   const tbsAliases = ["the-beard-struggle", "thebeardstruggle", "beard-struggle", "the-beard-struggle-us", "beardstruggle"];
   if (tbsAliases.includes(norm)) {

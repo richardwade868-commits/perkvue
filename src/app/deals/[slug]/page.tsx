@@ -67,6 +67,7 @@ export async function generateStaticParams() {
     { slug: "dc-house-us" },
     { slug: "dc-house" },
     { slug: "dchouse" },
+    { slug: "im8-health-deals" },
     { slug: "im8-health-us" },
     { slug: "im8" },
     { slug: "im8health" },

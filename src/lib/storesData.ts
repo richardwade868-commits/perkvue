@@ -81,6 +81,84 @@ export const IM8_COUPONS: Coupon[] = [
   }
 ];
 
+export const IM8_DEALS_STORE: Store = {
+  id: "im8-health-deals",
+  name: "IM8 Health",
+  slug: "im8-health-deals",
+  logo: "/logos/im8health.png",
+  website: "https://www.im8health.com/RICHARD05376",
+  affiliate_url: "https://www.im8health.com/RICHARD05376",
+  category: "Cellular Nutrition & Longevity",
+  description: "92-in-1 Daily Cellular Longevity System formulated by leading scientists. Clinically designed to optimize gut microbiome, cellular vitality, sustained clean energy, and systemic renewal.",
+  rating: 4.95,
+  reviews_count: 3820,
+  benefit: "Up to 45% Off with Code RICHARD05376",
+  badge: "Featured Longevity Partner"
+};
+
+export const IM8_DEALS_COUPONS: Coupon[] = [
+  {
+    id: "im8-deals-1",
+    code: "RICHARD05376",
+    discount: "45% OFF",
+    title: "Up to 45% Off Daily Longevity Drinks & Core Bundles",
+    description: "Verified up to 45% off single-purchase and starter bundles at IM8 Health with code RICHARD05376.",
+    is_verified: true,
+    is_auto_applied: false,
+    expiry_date: "2026-12-31",
+    affiliate_url: "https://www.im8health.com/RICHARD05376",
+    store: IM8_DEALS_STORE,
+    storeSlug: "im8-health-deals",
+    storeName: "IM8 Health",
+    uses_count: 1540
+  },
+  {
+    id: "im8-deals-2",
+    code: "RICHARD05376",
+    discount: "20% OFF",
+    title: "20% Off Monthly Subscription + Free Stainless Shaker Kit",
+    description: "Save 20% on monthly refills plus get a free stainless shaker and travel sachets.",
+    is_verified: true,
+    is_auto_applied: false,
+    expiry_date: "2026-12-31",
+    affiliate_url: "https://www.im8health.com/RICHARD05376",
+    store: IM8_DEALS_STORE,
+    storeSlug: "im8-health-deals",
+    storeName: "IM8 Health",
+    uses_count: 980
+  },
+  {
+    id: "im8-deals-3",
+    code: "",
+    discount: "FREE SHIP",
+    title: "Free Carbon-Neutral US Shipping on Orders $50+",
+    description: "Free standard US delivery automatically applied on orders over $50.",
+    is_verified: true,
+    is_auto_applied: true,
+    expiry_date: "2026-12-31",
+    affiliate_url: "https://www.im8health.com/RICHARD05376",
+    store: IM8_DEALS_STORE,
+    storeSlug: "im8-health-deals",
+    storeName: "IM8 Health",
+    uses_count: 720
+  },
+  {
+    id: "im8-deals-4",
+    code: "RICHARD05376",
+    discount: "$40 OFF",
+    title: "$40 Off 90-Day Complete Longevity System Bundle",
+    description: "Get $40 instant savings on the 3-month cellular replenishment bundle with code RICHARD05376.",
+    is_verified: true,
+    is_auto_applied: false,
+    expiry_date: "2026-12-31",
+    affiliate_url: "https://www.im8health.com/RICHARD05376",
+    store: IM8_DEALS_STORE,
+    storeSlug: "im8-health-deals",
+    storeName: "IM8 Health",
+    uses_count: 490
+  }
+];
+
 // ==========================================
 // 2. SAFE GLOBAL MEGA-BRANDS WITH 100% WORKING LOCAL SVG LOGOS
 // ==========================================
@@ -1371,6 +1449,9 @@ export function getStoreBySlug(slug: string): { store: Store; coupons: Coupon[] 
   if (vessiAliases.includes(norm)) {
     return { store: VESSI_STORE, coupons: VESSI_COUPONS };
   }
+  if (norm === "im8-health-deals") {
+    return { store: IM8_DEALS_STORE, coupons: IM8_DEALS_COUPONS };
+  }
   const im8Aliases = ["im8-health-us", "im8", "im8health", "im8-health", "im8health-us"];
   if (im8Aliases.includes(norm)) {
     return { store: IM8_STORE, coupons: IM8_COUPONS };
@@ -1723,6 +1804,7 @@ export const SECRET_CAMPAIGN_STORES: { store: Store; aliases: string[]; coupons?
   { store: VESSI_STORE, aliases: ["vessi", "vessi-shoes", "vessishoes", "vessi-footwear", "vessi-us", "vessi-waterproof"], coupons: VESSI_COUPONS },
   { store: CANDY_IN_BULK_STORE, aliases: ["candy-in-bulk", "candyinbulk", "candy-in-bulk-us", "candyinbulk-us", "candy-in-bulk-deals", "swedish-candy", "swedish-candy-land"], coupons: CANDY_IN_BULK_COUPONS },
   { store: PONGBOT_STORE, aliases: ["pongbot", "pongbot-us", "pongbotsports", "pongbot-sports", "pong-bot", "pongbot-deals", "pongbot-robot"], coupons: PONGBOT_COUPONS },
+  { store: IM8_DEALS_STORE, aliases: ["im8-health-deals"], coupons: IM8_DEALS_COUPONS },
   { store: IM8_STORE, aliases: ["im8-health-us", "im8", "im8health", "im8-health", "im8health-us"], coupons: IM8_COUPONS },
   { store: DC_HOUSE_STORE, aliases: ["dc-house-us", "dc-house", "dchouse", "dchouse-us", "dc-house-power"], coupons: DC_HOUSE_COUPONS },
   { store: DEERRUN_STORE, aliases: ["deerrun-us", "deerrun", "deerruntreadmill", "deer-run", "deerrun-fitness", "joyfit"], coupons: DEERRUN_COUPONS },

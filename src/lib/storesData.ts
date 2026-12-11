@@ -159,6 +159,84 @@ export const IM8_DEALS_COUPONS: Coupon[] = [
   }
 ];
 
+export const RONE_NUTRITION_STORE: Store = {
+  id: "rone-nutrition",
+  name: "RONE Nutrition",
+  slug: "rone-nutrition",
+  logo: "/logos/rone-official-yellow.png",
+  website: "https://www.ronenutrition.com/Methew",
+  affiliate_url: "https://www.ronenutrition.com/Methew",
+  category: "Natural Energy & Nutrition",
+  description: "Run On Nature's Energy (RONE Nutrition). 100% natural Supercharged Honey energy packs, raw honey with green tea caffeine, lion's mane mushroom adaptogens, and electrolyte hydration.",
+  rating: 4.9,
+  reviews_count: 1420,
+  benefit: "20% Off Sitewide with Code METHEW",
+  badge: "Official Partner"
+};
+
+export const RONE_NUTRITION_COUPONS: Coupon[] = [
+  {
+    id: "rone-deal-1",
+    code: "METHEW",
+    discount: "20% OFF",
+    title: "Exclusive 20% Off Entire RONE Order",
+    description: "Save an exclusive 20% on all natural Supercharged Honey endurance packs and clean adaptogen mixes using verified code METHEW.",
+    is_verified: true,
+    is_auto_applied: false,
+    expiry_date: "2026-12-31",
+    affiliate_url: "https://www.ronenutrition.com/Methew",
+    store: RONE_NUTRITION_STORE,
+    storeSlug: "rone-nutrition",
+    storeName: "RONE Nutrition",
+    uses_count: 1120
+  },
+  {
+    id: "rone-deal-2",
+    code: "",
+    discount: "UP TO 55%",
+    title: "Up to 55% Off Seasonal Vitality & Energy Bundles",
+    description: "Save up to 55% with limited-time seasonal savings on multipack Supercharged Honey supplies and workout nutrition.",
+    is_verified: true,
+    is_auto_applied: true,
+    expiry_date: "2026-12-31",
+    affiliate_url: "https://www.ronenutrition.com/Methew",
+    store: RONE_NUTRITION_STORE,
+    storeSlug: "rone-nutrition",
+    storeName: "RONE Nutrition",
+    uses_count: 840
+  },
+  {
+    id: "rone-deal-3",
+    code: "METHEW",
+    discount: "15% OFF",
+    title: "15% Off Sitewide Promo Code (Verified Working)",
+    description: "Apply active promo code METHEW at checkout to receive an instant 15% discount across all energy honey pouches.",
+    is_verified: true,
+    is_auto_applied: false,
+    expiry_date: "2026-12-31",
+    affiliate_url: "https://www.ronenutrition.com/Methew",
+    store: RONE_NUTRITION_STORE,
+    storeSlug: "rone-nutrition",
+    storeName: "RONE Nutrition",
+    uses_count: 690
+  },
+  {
+    id: "rone-deal-5",
+    code: "",
+    discount: "FREE SHIP",
+    title: "Free Tracked Nationwide Doorstep Delivery",
+    description: "Receive 100% free tracked standard shipping across the United States calculated automatically on qualifying domestic orders.",
+    is_verified: true,
+    is_auto_applied: true,
+    expiry_date: "2026-12-31",
+    affiliate_url: "https://www.ronenutrition.com/Methew",
+    store: RONE_NUTRITION_STORE,
+    storeSlug: "rone-nutrition",
+    storeName: "RONE Nutrition",
+    uses_count: 510
+  }
+];
+
 // ==========================================
 // 2. SAFE GLOBAL MEGA-BRANDS WITH 100% WORKING LOCAL SVG LOGOS
 // ==========================================
@@ -1449,6 +1527,10 @@ export function getStoreBySlug(slug: string): { store: Store; coupons: Coupon[] 
   if (vessiAliases.includes(norm)) {
     return { store: VESSI_STORE, coupons: VESSI_COUPONS };
   }
+  const roneAliases = ["rone-nutrition", "ronenutrition", "rone", "rone-nutrition-us", "ronenutrition-us"];
+  if (roneAliases.includes(norm)) {
+    return { store: RONE_NUTRITION_STORE, coupons: RONE_NUTRITION_COUPONS };
+  }
   if (norm === "im8-health-deals") {
     return { store: IM8_DEALS_STORE, coupons: IM8_DEALS_COUPONS };
   }
@@ -1803,6 +1885,7 @@ export const SECRET_CAMPAIGN_STORES: { store: Store; aliases: string[]; coupons?
   { store: VESSI_STORE, aliases: ["vessi", "vessi-shoes", "vessishoes", "vessi-footwear", "vessi-us", "vessi-waterproof"], coupons: VESSI_COUPONS },
   { store: CANDY_IN_BULK_STORE, aliases: ["candy-in-bulk", "candyinbulk", "candy-in-bulk-us", "candyinbulk-us", "candy-in-bulk-deals", "swedish-candy", "swedish-candy-land"], coupons: CANDY_IN_BULK_COUPONS },
   { store: PONGBOT_STORE, aliases: ["pongbot", "pongbot-us", "pongbotsports", "pongbot-sports", "pong-bot", "pongbot-deals", "pongbot-robot"], coupons: PONGBOT_COUPONS },
+  { store: RONE_NUTRITION_STORE, aliases: ["rone-nutrition", "ronenutrition", "rone", "rone-nutrition-us", "ronenutrition-us"], coupons: RONE_NUTRITION_COUPONS },
   { store: IM8_DEALS_STORE, aliases: ["im8-health-deals"], coupons: IM8_DEALS_COUPONS },
   { store: IM8_STORE, aliases: ["im8-health-us", "im8", "im8health", "im8-health", "im8health-us"], coupons: IM8_COUPONS },
   { store: DC_HOUSE_STORE, aliases: ["dc-house-us", "dc-house", "dchouse", "dchouse-us", "dc-house-power"], coupons: DC_HOUSE_COUPONS },

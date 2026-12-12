@@ -437,52 +437,52 @@ export const CAMPAIGN_BRAND_SEO_DATA: Record<string, BrandSeoEntry> = {
   // 7. YOUNG ELECTRIC BIKES (E-Bikes) - Spend PKR 8,209+
   "young-electric-bikes": {
     slug: "young-electric-bikes",
-    aliases: ["youngelectric", "young-electric"],
+    aliases: ["youngelectric", "young-electric", "youngelectricbikes", "young-electric-us"],
     brandName: "Young Electric Bikes",
-    category: "Electric Bicycles & Outdoor Mobility",
-    h1: "Young Electric Bikes Promo Codes, E-Bike Discounts & Deals",
-    metaTitle: "$200 Off Young Electric Bikes Coupons & E-Bike Codes (Nov 2026)",
-    metaDescription: "Save up to $200 on all-terrain fat-tire electric bikes, hunting e-bikes, and folding commuter bikes with verified Young Electric promo codes. Free US shipping included.",
+    category: "Electric Bicycles, Hitch Racks & Outdoor Mobility",
+    h1: "Young Electric Bikes Promo Deals, Hitch Rack Discounts & Coupons",
+    metaTitle: "Up to 60% Off Young Electric Bikes Deals & Racks (Dec 2026)",
+    metaDescription: "Save up to 60% during the Young Electric Christmas Sale, $400 off E-Trike Hitch Racks, $235 off 2-Bike Folding Racks, and free US shipping over $99.",
     keywords: [
-      "young electric bikes discount code", "young electric promo code", "young electric e-bike coupon",
-      "young electric bike sale", "young electric coupons"
+      "young electric bikes discount code", "young electric promo code", "young electric bike coupon",
+      "youngelectricbikes coupon code", "young electric hitch rack deal", "young electric bike sale"
     ],
     ratingValue: 4.90,
     reviewCount: 1240,
     overview: [
-      "Young Electric Bikes designs rugged, long-range electric bicycles engineered for outdoor adventure, off-road hunting trails, and daily urban commuting. Powered by high-torque Bafang hub motors, LG/Samsung lithium battery cells, and all-terrain puncture-resistant fat tires, their e-bikes conquer steep inclines and rough trails effortlessly.",
-      "All bikes come 85% pre-assembled with durable aluminum alloy frames, hydraulic disc brakes, and multi-functional LCD displays. Our deal curators test Young Electric Bikes discount codes daily to deliver verified savings on electric mobility."
+      "Young Electric Bikes builds heavy-duty electric bike hitch racks, E-Trike carriers, and off-road electric bicycles engineered for rugged outdoor transport and trail adventures. Their 2-inch hitch receiver racks with loading ramps make transporting heavy fat-tire e-bikes effortless.",
+      "Our verification team tests Young Electric Bikes offers directly at checkout so shoppers get accurate, active December 2026 seasonal markdowns—including Christmas Sale savings up to 60% off, flash deals up to $400 off, clearance markdowns, and free US shipping on orders over $99."
     ],
     savingsTips: [
-      "Save Up to $200 with Code: Apply verified code ELECTRIC200 at checkout for up to $200 off premium hunting and commuter models.",
-      "Free Tracked US Shipping: Enjoy free freight shipping on all electric bicycle models shipped across the continental United States.",
-      "Accessories Bundles: Add front racks, pannier bags, and heavy-duty locks to your bike order for automated bundle savings."
+      "Christmas Sale (Up to 60% Off): Shop automatic holiday markdowns on heavy-duty hitch bike racks and accessories through December 27 with no promo code required.",
+      "Save $400 on E-Trike Hitch Rack: Grab flash-sale pricing at $499 (regularly $899) directly in your cart.",
+      "Free US Shipping Over $99: Qualifying US orders over $99 automatically receive free standard shipping plus 30-day price protection."
     ],
     howToApply: [
       {
         step: 1,
-        title: "Copy E-Bike Code",
-        description: "Click 'Get Code' on the voucher card to copy the latest Young Electric coupon code."
+        title: "Choose a Verified Offer",
+        description: "Click 'Activate Deal' on any active Young Electric Bikes offer above to open the official store with tracking applied."
       },
       {
         step: 2,
-        title: "Choose E-Bike Model",
-        description: "Pick your model (Scout, Viper, or E-Scout) and select frame color and battery capacity."
+        title: "Add Racks or Gear to Cart",
+        description: "Select your hitch e-bike rack, E-Trike carrier, or locking accessories—sale prices are already marked down automatically."
       },
       {
         step: 3,
-        title: "Apply Code in Cart",
-        description: "Paste your coupon code into the discount box at checkout and apply before finalizing payment."
+        title: "Verify Free Shipping at Checkout",
+        description: "Confirm your order exceeds $99 to unlock free standard US shipping automatically at checkout."
       }
     ],
     faqs: [
       {
-        question: "What is the best Young Electric Bikes promo code?",
-        answer: "Active coupon code ELECTRIC200 grants up to $200 off flagship all-terrain and hunting fat-tire e-bikes."
+        question: "What is the best Young Electric Bikes deal in December 2026?",
+        answer: "Young Electric Bikes is running a Christmas Sale with up to 60% off select hitch racks and gear, including $400 off the E-Trike Hitch Rack ($499 vs $899) and $235 off the 2-Bike Folding Rack with Lock & Ramp."
       },
       {
-        question: "What is the range on Young Electric e-bikes?",
-        answer: "Depending on battery capacity and pedal-assist level, Young Electric bikes achieve between 45 to 70+ miles per charge."
+        question: "Does Young Electric Bikes offer free US shipping?",
+        answer: "Yes, Young Electric Bikes provides free standard US shipping on all orders over $99 ($15 flat shipping on orders under $99)."
       }
     ]
   },
@@ -910,7 +910,163 @@ export const CAMPAIGN_BRAND_SEO_DATA: Record<string, BrandSeoEntry> = {
         answer: "Clinical trials indicate visible improvements in skin texture, redness reduction, and hydration within 6 to 8 weeks of daily application."
       }
     ]
-  }
+  },
+
+  "usa-berkey-filters": {
+    slug: "usa-berkey-filters",
+    aliases: ["usaberkeyfilters", "usa-berkey", "berkey-filters", "berkey-water-filters", "the-berkey"],
+    brandName: "USA Berkey Filters",
+    category: "Gravity Water Purification & Filtration Elements",
+    h1: "USA Berkey Filters Coupon Codes, Verified Discounts & System Deals",
+    metaTitle: "Up to 35% Off USA Berkey Filters Coupon Codes (Dec 2026)",
+    metaDescription: "Save up to 35% on USA Berkey Filters stainless steel gravity water purifiers & replacement elements with verified code USA20. Free US shipping available.",
+    keywords: [
+      "usa berkey filters coupon code", "usa berkey filters promo code", "usaberkeyfilters coupon code",
+      "usa berkey filters discount code", "berkey water filter coupon code", "berkey coupon code"
+    ],
+    ratingValue: 4.92,
+    reviewCount: 1850,
+    overview: [
+      "USA Berkey Filters is a trusted authorized supplier of stainless steel gravity-fed water purification systems, Black Berkey replacement elements, and fluoride/arsenic reduction filters designed for clean drinking water at home or off-grid without electricity or plumbing.",
+      "Our deal editors verify USA Berkey Filters coupon codes daily at checkout so you can stack verified partner code USA20 with seasonal system bundles for up to 35% off."
+    ],
+    savingsTips: [
+      "Apply Verified Code USA20: Enter code USA20 at checkout for 20% off eligible water filtration systems, replacement elements, and accessories.",
+      "Bundle & Save Up to 35%: Pair stainless steel gravity chambers with multi-pack replacement elements to maximize total savings.",
+      "Free Mainland US Shipping: Qualifying system and bundle orders include free tracked shipping across the continental United States."
+    ],
+    howToApply: [
+      {
+        step: 1,
+        title: "Copy Verified USA20 Code",
+        description: "Click 'Get Code' on the top USA Berkey Filters offer above to copy code USA20 and open the official store."
+      },
+      {
+        step: 2,
+        title: "Select Your Berkey System or Filters",
+        description: "Choose your preferred stainless steel gravity purifier size or replacement filter pack and add it to your cart."
+      },
+      {
+        step: 3,
+        title: "Apply Code at Checkout",
+        description: "Paste USA20 into the promo code field during checkout to activate your instant discount."
+      }
+    ],
+    faqs: [
+      {
+        question: "What is the best USA Berkey Filters coupon code in December 2026?",
+        answer: "Verified partner code USA20 gives 20% off eligible items and combines with bundle markdowns for up to 35% total savings."
+      },
+      {
+        question: "Does USA Berkey Filters work on replacement Black Berkey elements?",
+        answer: "Yes, eligible replacement filter elements and fluoride add-ons qualify for verified code savings and bundle discounts."
+      }
+    ]
+  },
+
+  "rone-nutrition": {
+    slug: "rone-nutrition",
+    aliases: ["ronenutrition", "rone", "rone-supercharged-honey"],
+    brandName: "RONE Nutrition",
+    category: "Functional Honey, Shilajit & Natural Performance Supplements",
+    h1: "RONE Nutrition Promo Codes, Supercharged Honey Discounts & Deals",
+    metaTitle: "Up to 25% Off RONE Nutrition Promo Codes & Coupons (Dec 2026)",
+    metaDescription: "Save up to 25% on RONE Nutrition Supercharged Honey, Himalayan Shilajit, and vitality bundles with verified promo codes. Tested December 2026.",
+    keywords: [
+      "rone nutrition promo code", "rone nutrition coupon code", "rone nutrition discount code",
+      "rone supercharged honey coupon", "rone nutrition deals", "ronenutrition promo"
+    ],
+    ratingValue: 4.88,
+    reviewCount: 940,
+    overview: [
+      "RONE Nutrition crafts functional wellness supplements anchored by their signature Supercharged Honey—blending raw wildflower honey with Himalayan Shilajit, Tongkat Ali, and Black Maca for clean daily energy, stamina, and recovery.",
+      "Every RONE Nutrition batch is third-party lab tested for purity and potency. Check our verified RONE Nutrition promo codes and multi-jar bundle offers below before placing your order."
+    ],
+    savingsTips: [
+      "Use Verified Code RONE10: Apply RONE10 at checkout for instant savings on individual jars and starter packs.",
+      "Multi-Jar Bundles (Up to 25% Off): Stocking up on 2-pack or 3-pack Supercharged Honey bundles lowers your per-jar cost by up to 25%.",
+      "Subscribe & Save: Recurring monthly delivery options unlock extra automatic discounts plus priority fulfillment."
+    ],
+    howToApply: [
+      {
+        step: 1,
+        title: "Copy Verified RONE Code",
+        description: "Click 'Get Code' on the RONE Nutrition coupon card above to copy the active promo code."
+      },
+      {
+        step: 2,
+        title: "Choose Your Honey or Bundle",
+        description: "Add Supercharged Honey jars or multi-pack vitality bundles to your RONE Nutrition shopping cart."
+      },
+      {
+        step: 3,
+        title: "Paste Promo Code at Checkout",
+        description: "Enter the code in the 'Discount code' field at checkout and click Apply to see your updated total."
+      }
+    ],
+    faqs: [
+      {
+        question: "What is the best RONE Nutrition promo code right now?",
+        answer: "Verified code RONE10 provides instant checkout savings, and multi-jar Supercharged Honey bundles save up to 25% off single-jar pricing."
+      },
+      {
+        question: "Are RONE Nutrition products third-party lab tested?",
+        answer: "Yes, RONE Nutrition third-party tests their Shilajit and Supercharged Honey formulas for heavy metals and purity."
+      }
+    ]
+  },
+
+  "chomp-shop": {
+    slug: "chomp-shop",
+    aliases: ["chompshop", "chompsaw", "chomp-saw"],
+    brandName: "ChompShop",
+    category: "Kid-Safe Power Tools, STEM Kits & Cardboard Cutters",
+    h1: "ChompShop Promo Codes, ChompSaw Discounts & STEM Bundle Deals",
+    metaTitle: "ChompShop Promo Codes & ChompSaw Deals (Dec 2026)",
+    metaDescription: "Save on the Shark Tank-featured ChompSaw kid-safe cardboard cutter, Maker's Bundles, and STEM classroom kits with verified ChompShop offers.",
+    keywords: [
+      "chomp shop promo code", "chompshop coupon code", "chompsaw discount code",
+      "chompsaw coupon", "chomp shop discount", "chompshop deals"
+    ],
+    ratingValue: 4.94,
+    reviewCount: 2150,
+    overview: [
+      "ChompShop is the maker of the viral Shark Tank-featured ChompSaw—a kid-safe, finger-friendly power tool engineered specifically for cutting cardboard, craft foam, and creative STEM builds without sharp exposed blades.",
+      "Loved by parents, homeschoolers, and school makerspaces, ChompShop offers standalone ChompSaw kits, Maker's Bundles, and multi-unit classroom packs. Browse our verified December 2026 ChompShop deals below."
+    ],
+    savingsTips: [
+      "Shop Maker's Bundles: Bundling the ChompSaw with extra blades, hole punches, and storage bags saves compared to buying accessories separately.",
+      "Classroom & Small Group Packs: Educators and co-ops get built-in multi-unit bundle discounts on Small Group and Classroom Essentials kits.",
+      "Seasonal Holiday Deals: Watch for limited-time holiday bundle markdowns and free US shipping offers on qualifying orders."
+    ],
+    howToApply: [
+      {
+        step: 1,
+        title: "Select a Verified ChompShop Offer",
+        description: "Click 'Get Code' or 'Activate Deal' on the top ChompShop offer above to open the official store."
+      },
+      {
+        step: 2,
+        title: "Pick Your ChompSaw Kit",
+        description: "Choose the ChompSaw Starter Kit, Maker's Bundle, or Classroom Pack and add it to your cart."
+      },
+      {
+        step: 3,
+        title: "Apply Discount at Checkout",
+        description: "If your offer includes a promo code, paste it in the checkout discount box; bundle savings apply automatically."
+      }
+    ],
+    faqs: [
+      {
+        question: "Is the ChompSaw safe for kids?",
+        answer: "Yes, the ChompSaw uses a specialized reciprocating punch mechanism rather than a spinning sharp blade, making it kid-safe for ages 5+ with supervision."
+      },
+      {
+        question: "Does ChompShop offer discounts for schools and makerspaces?",
+        answer: "Yes, ChompShop offers dedicated Small Group and Classroom Essentials bundles with multi-unit savings."
+      }
+    ]
+  },
 };
 
 /**

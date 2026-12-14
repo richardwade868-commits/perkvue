@@ -1567,6 +1567,708 @@ export const CAMPAIGN_BRAND_SEO_DATA: Record<string, BrandSeoEntry> = {
         "answer": "Yes, complete stroller + bassinet + car seat bundles provide substantial savings compared to buying components individually."
       }
     ]
+  },
+
+  "apple": {
+    "slug": "apple",
+    "aliases": [],
+    "brandName": "Apple",
+    "category": "Technology & Hardware",
+    "h1": "Apple Promo Codes, Verified Coupons & Deals (2026)",
+    "metaTitle": "20% OFF Apple Promo Codes & Coupons (Dec 2026)",
+    "metaDescription": "Save up to 20% OFF on Apple. Apple verified promo codes, seasonal deals, and direct store savings.",
+    "keywords": [
+      "apple promo code",
+      "apple coupon code",
+      "apple discount code",
+      "apple coupons",
+      "apple deals 2026"
+    ],
+    "ratingValue": 4.88,
+    "reviewCount": 650,
+    "overview": [
+      "Apple verified promo codes, seasonal deals, and direct store savings.",
+      "Our verification team monitors Apple offers in December 2026 so shoppers can claim active discounts, bundle markdowns, and direct checkout savings without expired codes."
+    ],
+    "savingsTips": [
+      "Activate Direct Store Savings: Click 'Activate Deal' above to unlock 20% OFF on Apple automatically at checkout.",
+      "Check Multi-Item Bundles & Shipping Perks: Review Apple's cart thresholds for automatic bundle discounts and free shipping offers."
+    ],
+    "howToApply": [
+      {
+        "step": 1,
+        "title": "Select Apple Offer",
+        "description": "Click 'Get Code' or 'Activate Deal' on the top Apple offer above."
+      },
+      {
+        "step": 2,
+        "title": "Shop Apple",
+        "description": "Add your preferred Apple products to your shopping cart."
+      },
+      {
+        "step": 3,
+        "title": "Apply at Checkout",
+        "description": "Proceed to checkout where eligible deal pricing applies automatically."
+      }
+    ],
+    "faqs": [
+      {
+        "question": "What is the best Apple discount in December 2026?",
+        "answer": "You can save up to 20% OFF through Apple's active December 2026 storewide promotions."
+      },
+      {
+        "question": "Are Apple offers verified on PromoRegistry?",
+        "answer": "Yes, all Apple coupons and direct partner deals are checked regularly for active checkout savings."
+      }
+    ]
+  },
+
+  "nike": {
+    "slug": "nike",
+    "aliases": [],
+    "brandName": "Nike",
+    "category": "Athletic & Performance",
+    "h1": "Nike Promo Codes, Verified Coupons & Deals (2026)",
+    "metaTitle": "20% OFF Nike Promo Codes & Coupons (Dec 2026)",
+    "metaDescription": "Save up to 20% OFF on Nike. Nike verified promo codes, seasonal deals, and direct store savings.",
+    "keywords": [
+      "nike promo code",
+      "nike coupon code",
+      "nike discount code",
+      "nike coupons",
+      "nike deals 2026"
+    ],
+    "ratingValue": 4.88,
+    "reviewCount": 650,
+    "overview": [
+      "Nike verified promo codes, seasonal deals, and direct store savings.",
+      "Our verification team monitors Nike offers in December 2026 so shoppers can claim active discounts, bundle markdowns, and direct checkout savings without expired codes."
+    ],
+    "savingsTips": [
+      "Activate Direct Store Savings: Click 'Activate Deal' above to unlock 20% OFF on Nike automatically at checkout.",
+      "Check Multi-Item Bundles & Shipping Perks: Review Nike's cart thresholds for automatic bundle discounts and free shipping offers."
+    ],
+    "howToApply": [
+      {
+        "step": 1,
+        "title": "Select Nike Offer",
+        "description": "Click 'Get Code' or 'Activate Deal' on the top Nike offer above."
+      },
+      {
+        "step": 2,
+        "title": "Shop Nike",
+        "description": "Add your preferred Nike products to your shopping cart."
+      },
+      {
+        "step": 3,
+        "title": "Apply at Checkout",
+        "description": "Proceed to checkout where eligible deal pricing applies automatically."
+      }
+    ],
+    "faqs": [
+      {
+        "question": "What is the best Nike discount in December 2026?",
+        "answer": "You can save up to 20% OFF through Nike's active December 2026 storewide promotions."
+      },
+      {
+        "question": "Are Nike offers verified on PromoRegistry?",
+        "answer": "Yes, all Nike coupons and direct partner deals are checked regularly for active checkout savings."
+      }
+    ]
+  },
+
+  "amazon": {
+    "slug": "amazon",
+    "aliases": [],
+    "brandName": "Amazon",
+    "category": "Everyday Essentials",
+    "h1": "Amazon Promo Codes, Verified Coupons & Deals (2026)",
+    "metaTitle": "20% OFF Amazon Promo Codes & Coupons (Dec 2026)",
+    "metaDescription": "Save up to 20% OFF on Amazon. Amazon verified promo codes, seasonal deals, and direct store savings.",
+    "keywords": [
+      "amazon promo code",
+      "amazon coupon code",
+      "amazon discount code",
+      "amazon coupons",
+      "amazon deals 2026"
+    ],
+    "ratingValue": 4.88,
+    "reviewCount": 650,
+    "overview": [
+      "Amazon verified promo codes, seasonal deals, and direct store savings.",
+      "Our verification team monitors Amazon offers in December 2026 so shoppers can claim active discounts, bundle markdowns, and direct checkout savings without expired codes."
+    ],
+    "savingsTips": [
+      "Activate Direct Store Savings: Click 'Activate Deal' above to unlock 20% OFF on Amazon automatically at checkout.",
+      "Check Multi-Item Bundles & Shipping Perks: Review Amazon's cart thresholds for automatic bundle discounts and free shipping offers."
+    ],
+    "howToApply": [
+      {
+        "step": 1,
+        "title": "Select Amazon Offer",
+        "description": "Click 'Get Code' or 'Activate Deal' on the top Amazon offer above."
+      },
+      {
+        "step": 2,
+        "title": "Shop Amazon",
+        "description": "Add your preferred Amazon products to your shopping cart."
+      },
+      {
+        "step": 3,
+        "title": "Apply at Checkout",
+        "description": "Proceed to checkout where eligible deal pricing applies automatically."
+      }
+    ],
+    "faqs": [
+      {
+        "question": "What is the best Amazon discount in December 2026?",
+        "answer": "You can save up to 20% OFF through Amazon's active December 2026 storewide promotions."
+      },
+      {
+        "question": "Are Amazon offers verified on PromoRegistry?",
+        "answer": "Yes, all Amazon coupons and direct partner deals are checked regularly for active checkout savings."
+      }
+    ]
+  },
+
+  "sephora": {
+    "slug": "sephora",
+    "aliases": [],
+    "brandName": "Sephora",
+    "category": "Luxury & Wellness",
+    "h1": "Sephora Promo Codes, Verified Coupons & Deals (2026)",
+    "metaTitle": "20% OFF Sephora Promo Codes & Coupons (Dec 2026)",
+    "metaDescription": "Save up to 20% OFF on Sephora. Sephora verified promo codes, seasonal deals, and direct store savings.",
+    "keywords": [
+      "sephora promo code",
+      "sephora coupon code",
+      "sephora discount code",
+      "sephora coupons",
+      "sephora deals 2026"
+    ],
+    "ratingValue": 4.88,
+    "reviewCount": 650,
+    "overview": [
+      "Sephora verified promo codes, seasonal deals, and direct store savings.",
+      "Our verification team monitors Sephora offers in December 2026 so shoppers can claim active discounts, bundle markdowns, and direct checkout savings without expired codes."
+    ],
+    "savingsTips": [
+      "Activate Direct Store Savings: Click 'Activate Deal' above to unlock 20% OFF on Sephora automatically at checkout.",
+      "Check Multi-Item Bundles & Shipping Perks: Review Sephora's cart thresholds for automatic bundle discounts and free shipping offers."
+    ],
+    "howToApply": [
+      {
+        "step": 1,
+        "title": "Select Sephora Offer",
+        "description": "Click 'Get Code' or 'Activate Deal' on the top Sephora offer above."
+      },
+      {
+        "step": 2,
+        "title": "Shop Sephora",
+        "description": "Add your preferred Sephora products to your shopping cart."
+      },
+      {
+        "step": 3,
+        "title": "Apply at Checkout",
+        "description": "Proceed to checkout where eligible deal pricing applies automatically."
+      }
+    ],
+    "faqs": [
+      {
+        "question": "What is the best Sephora discount in December 2026?",
+        "answer": "You can save up to 20% OFF through Sephora's active December 2026 storewide promotions."
+      },
+      {
+        "question": "Are Sephora offers verified on PromoRegistry?",
+        "answer": "Yes, all Sephora coupons and direct partner deals are checked regularly for active checkout savings."
+      }
+    ]
+  },
+
+  "samsung": {
+    "slug": "samsung",
+    "aliases": [],
+    "brandName": "Samsung",
+    "category": "Technology & Hardware",
+    "h1": "Samsung Promo Codes, Verified Coupons & Deals (2026)",
+    "metaTitle": "20% OFF Samsung Promo Codes & Coupons (Dec 2026)",
+    "metaDescription": "Save up to 20% OFF on Samsung. Samsung verified promo codes, seasonal deals, and direct store savings.",
+    "keywords": [
+      "samsung promo code",
+      "samsung coupon code",
+      "samsung discount code",
+      "samsung coupons",
+      "samsung deals 2026"
+    ],
+    "ratingValue": 4.88,
+    "reviewCount": 650,
+    "overview": [
+      "Samsung verified promo codes, seasonal deals, and direct store savings.",
+      "Our verification team monitors Samsung offers in December 2026 so shoppers can claim active discounts, bundle markdowns, and direct checkout savings without expired codes."
+    ],
+    "savingsTips": [
+      "Activate Direct Store Savings: Click 'Activate Deal' above to unlock 20% OFF on Samsung automatically at checkout.",
+      "Check Multi-Item Bundles & Shipping Perks: Review Samsung's cart thresholds for automatic bundle discounts and free shipping offers."
+    ],
+    "howToApply": [
+      {
+        "step": 1,
+        "title": "Select Samsung Offer",
+        "description": "Click 'Get Code' or 'Activate Deal' on the top Samsung offer above."
+      },
+      {
+        "step": 2,
+        "title": "Shop Samsung",
+        "description": "Add your preferred Samsung products to your shopping cart."
+      },
+      {
+        "step": 3,
+        "title": "Apply at Checkout",
+        "description": "Proceed to checkout where eligible deal pricing applies automatically."
+      }
+    ],
+    "faqs": [
+      {
+        "question": "What is the best Samsung discount in December 2026?",
+        "answer": "You can save up to 20% OFF through Samsung's active December 2026 storewide promotions."
+      },
+      {
+        "question": "Are Samsung offers verified on PromoRegistry?",
+        "answer": "Yes, all Samsung coupons and direct partner deals are checked regularly for active checkout savings."
+      }
+    ]
+  },
+
+  "lululemon": {
+    "slug": "lululemon",
+    "aliases": [],
+    "brandName": "Lululemon",
+    "category": "Athletic & Performance",
+    "h1": "Lululemon Promo Codes, Verified Coupons & Deals (2026)",
+    "metaTitle": "20% OFF Lululemon Promo Codes & Coupons (Dec 2026)",
+    "metaDescription": "Save up to 20% OFF on Lululemon. Lululemon verified promo codes, seasonal deals, and direct store savings.",
+    "keywords": [
+      "lululemon promo code",
+      "lululemon coupon code",
+      "lululemon discount code",
+      "lululemon coupons",
+      "lululemon deals 2026"
+    ],
+    "ratingValue": 4.88,
+    "reviewCount": 650,
+    "overview": [
+      "Lululemon verified promo codes, seasonal deals, and direct store savings.",
+      "Our verification team monitors Lululemon offers in December 2026 so shoppers can claim active discounts, bundle markdowns, and direct checkout savings without expired codes."
+    ],
+    "savingsTips": [
+      "Activate Direct Store Savings: Click 'Activate Deal' above to unlock 20% OFF on Lululemon automatically at checkout.",
+      "Check Multi-Item Bundles & Shipping Perks: Review Lululemon's cart thresholds for automatic bundle discounts and free shipping offers."
+    ],
+    "howToApply": [
+      {
+        "step": 1,
+        "title": "Select Lululemon Offer",
+        "description": "Click 'Get Code' or 'Activate Deal' on the top Lululemon offer above."
+      },
+      {
+        "step": 2,
+        "title": "Shop Lululemon",
+        "description": "Add your preferred Lululemon products to your shopping cart."
+      },
+      {
+        "step": 3,
+        "title": "Apply at Checkout",
+        "description": "Proceed to checkout where eligible deal pricing applies automatically."
+      }
+    ],
+    "faqs": [
+      {
+        "question": "What is the best Lululemon discount in December 2026?",
+        "answer": "You can save up to 20% OFF through Lululemon's active December 2026 storewide promotions."
+      },
+      {
+        "question": "Are Lululemon offers verified on PromoRegistry?",
+        "answer": "Yes, all Lululemon coupons and direct partner deals are checked regularly for active checkout savings."
+      }
+    ]
+  },
+
+  "spotify": {
+    "slug": "spotify",
+    "aliases": [],
+    "brandName": "Spotify",
+    "category": "Lifestyle & Media",
+    "h1": "Spotify Promo Codes, Verified Coupons & Deals (2026)",
+    "metaTitle": "20% OFF Spotify Promo Codes & Coupons (Dec 2026)",
+    "metaDescription": "Save up to 20% OFF on Spotify. Spotify verified promo codes, seasonal deals, and direct store savings.",
+    "keywords": [
+      "spotify promo code",
+      "spotify coupon code",
+      "spotify discount code",
+      "spotify coupons",
+      "spotify deals 2026"
+    ],
+    "ratingValue": 4.88,
+    "reviewCount": 650,
+    "overview": [
+      "Spotify verified promo codes, seasonal deals, and direct store savings.",
+      "Our verification team monitors Spotify offers in December 2026 so shoppers can claim active discounts, bundle markdowns, and direct checkout savings without expired codes."
+    ],
+    "savingsTips": [
+      "Activate Direct Store Savings: Click 'Activate Deal' above to unlock 20% OFF on Spotify automatically at checkout.",
+      "Check Multi-Item Bundles & Shipping Perks: Review Spotify's cart thresholds for automatic bundle discounts and free shipping offers."
+    ],
+    "howToApply": [
+      {
+        "step": 1,
+        "title": "Select Spotify Offer",
+        "description": "Click 'Get Code' or 'Activate Deal' on the top Spotify offer above."
+      },
+      {
+        "step": 2,
+        "title": "Shop Spotify",
+        "description": "Add your preferred Spotify products to your shopping cart."
+      },
+      {
+        "step": 3,
+        "title": "Apply at Checkout",
+        "description": "Proceed to checkout where eligible deal pricing applies automatically."
+      }
+    ],
+    "faqs": [
+      {
+        "question": "What is the best Spotify discount in December 2026?",
+        "answer": "You can save up to 20% OFF through Spotify's active December 2026 storewide promotions."
+      },
+      {
+        "question": "Are Spotify offers verified on PromoRegistry?",
+        "answer": "Yes, all Spotify coupons and direct partner deals are checked regularly for active checkout savings."
+      }
+    ]
+  },
+
+  "bestbuy": {
+    "slug": "bestbuy",
+    "aliases": [],
+    "brandName": "Best Buy",
+    "category": "Technology & Hardware",
+    "h1": "Best Buy Promo Codes, Verified Coupons & Deals (2026)",
+    "metaTitle": "20% OFF Best Buy Promo Codes & Coupons (Dec 2026)",
+    "metaDescription": "Save up to 20% OFF on Best Buy. Best Buy verified promo codes, seasonal deals, and direct store savings.",
+    "keywords": [
+      "best buy promo code",
+      "best buy coupon code",
+      "best buy discount code",
+      "best buy coupons",
+      "best buy deals 2026"
+    ],
+    "ratingValue": 4.88,
+    "reviewCount": 650,
+    "overview": [
+      "Best Buy verified promo codes, seasonal deals, and direct store savings.",
+      "Our verification team monitors Best Buy offers in December 2026 so shoppers can claim active discounts, bundle markdowns, and direct checkout savings without expired codes."
+    ],
+    "savingsTips": [
+      "Activate Direct Store Savings: Click 'Activate Deal' above to unlock 20% OFF on Best Buy automatically at checkout.",
+      "Check Multi-Item Bundles & Shipping Perks: Review Best Buy's cart thresholds for automatic bundle discounts and free shipping offers."
+    ],
+    "howToApply": [
+      {
+        "step": 1,
+        "title": "Select Best Buy Offer",
+        "description": "Click 'Get Code' or 'Activate Deal' on the top Best Buy offer above."
+      },
+      {
+        "step": 2,
+        "title": "Shop Best Buy",
+        "description": "Add your preferred Best Buy products to your shopping cart."
+      },
+      {
+        "step": 3,
+        "title": "Apply at Checkout",
+        "description": "Proceed to checkout where eligible deal pricing applies automatically."
+      }
+    ],
+    "faqs": [
+      {
+        "question": "What is the best Best Buy discount in December 2026?",
+        "answer": "You can save up to 20% OFF through Best Buy's active December 2026 storewide promotions."
+      },
+      {
+        "question": "Are Best Buy offers verified on PromoRegistry?",
+        "answer": "Yes, all Best Buy coupons and direct partner deals are checked regularly for active checkout savings."
+      }
+    ]
+  },
+
+  "adidas": {
+    "slug": "adidas",
+    "aliases": [],
+    "brandName": "Adidas",
+    "category": "Athletic & Performance",
+    "h1": "Adidas Promo Codes, Verified Coupons & Deals (2026)",
+    "metaTitle": "20% OFF Adidas Promo Codes & Coupons (Dec 2026)",
+    "metaDescription": "Save up to 20% OFF on Adidas. Adidas verified promo codes, seasonal deals, and direct store savings.",
+    "keywords": [
+      "adidas promo code",
+      "adidas coupon code",
+      "adidas discount code",
+      "adidas coupons",
+      "adidas deals 2026"
+    ],
+    "ratingValue": 4.88,
+    "reviewCount": 650,
+    "overview": [
+      "Adidas verified promo codes, seasonal deals, and direct store savings.",
+      "Our verification team monitors Adidas offers in December 2026 so shoppers can claim active discounts, bundle markdowns, and direct checkout savings without expired codes."
+    ],
+    "savingsTips": [
+      "Activate Direct Store Savings: Click 'Activate Deal' above to unlock 20% OFF on Adidas automatically at checkout.",
+      "Check Multi-Item Bundles & Shipping Perks: Review Adidas's cart thresholds for automatic bundle discounts and free shipping offers."
+    ],
+    "howToApply": [
+      {
+        "step": 1,
+        "title": "Select Adidas Offer",
+        "description": "Click 'Get Code' or 'Activate Deal' on the top Adidas offer above."
+      },
+      {
+        "step": 2,
+        "title": "Shop Adidas",
+        "description": "Add your preferred Adidas products to your shopping cart."
+      },
+      {
+        "step": 3,
+        "title": "Apply at Checkout",
+        "description": "Proceed to checkout where eligible deal pricing applies automatically."
+      }
+    ],
+    "faqs": [
+      {
+        "question": "What is the best Adidas discount in December 2026?",
+        "answer": "You can save up to 20% OFF through Adidas's active December 2026 storewide promotions."
+      },
+      {
+        "question": "Are Adidas offers verified on PromoRegistry?",
+        "answer": "Yes, all Adidas coupons and direct partner deals are checked regularly for active checkout savings."
+      }
+    ]
+  },
+
+  "starbucks": {
+    "slug": "starbucks",
+    "aliases": [],
+    "brandName": "Starbucks",
+    "category": "Everyday Essentials",
+    "h1": "Starbucks Promo Codes, Verified Coupons & Deals (2026)",
+    "metaTitle": "20% OFF Starbucks Promo Codes & Coupons (Dec 2026)",
+    "metaDescription": "Save up to 20% OFF on Starbucks. Starbucks verified promo codes, seasonal deals, and direct store savings.",
+    "keywords": [
+      "starbucks promo code",
+      "starbucks coupon code",
+      "starbucks discount code",
+      "starbucks coupons",
+      "starbucks deals 2026"
+    ],
+    "ratingValue": 4.88,
+    "reviewCount": 650,
+    "overview": [
+      "Starbucks verified promo codes, seasonal deals, and direct store savings.",
+      "Our verification team monitors Starbucks offers in December 2026 so shoppers can claim active discounts, bundle markdowns, and direct checkout savings without expired codes."
+    ],
+    "savingsTips": [
+      "Activate Direct Store Savings: Click 'Activate Deal' above to unlock 20% OFF on Starbucks automatically at checkout.",
+      "Check Multi-Item Bundles & Shipping Perks: Review Starbucks's cart thresholds for automatic bundle discounts and free shipping offers."
+    ],
+    "howToApply": [
+      {
+        "step": 1,
+        "title": "Select Starbucks Offer",
+        "description": "Click 'Get Code' or 'Activate Deal' on the top Starbucks offer above."
+      },
+      {
+        "step": 2,
+        "title": "Shop Starbucks",
+        "description": "Add your preferred Starbucks products to your shopping cart."
+      },
+      {
+        "step": 3,
+        "title": "Apply at Checkout",
+        "description": "Proceed to checkout where eligible deal pricing applies automatically."
+      }
+    ],
+    "faqs": [
+      {
+        "question": "What is the best Starbucks discount in December 2026?",
+        "answer": "You can save up to 20% OFF through Starbucks's active December 2026 storewide promotions."
+      },
+      {
+        "question": "Are Starbucks offers verified on PromoRegistry?",
+        "answer": "Yes, all Starbucks coupons and direct partner deals are checked regularly for active checkout savings."
+      }
+    ]
+  },
+
+  "target": {
+    "slug": "target",
+    "aliases": [],
+    "brandName": "Target",
+    "category": "Everyday Essentials",
+    "h1": "Target Promo Codes, Verified Coupons & Deals (2026)",
+    "metaTitle": "20% OFF Target Promo Codes & Coupons (Dec 2026)",
+    "metaDescription": "Save up to 20% OFF on Target. Target verified promo codes, seasonal deals, and direct store savings.",
+    "keywords": [
+      "target promo code",
+      "target coupon code",
+      "target discount code",
+      "target coupons",
+      "target deals 2026"
+    ],
+    "ratingValue": 4.88,
+    "reviewCount": 650,
+    "overview": [
+      "Target verified promo codes, seasonal deals, and direct store savings.",
+      "Our verification team monitors Target offers in December 2026 so shoppers can claim active discounts, bundle markdowns, and direct checkout savings without expired codes."
+    ],
+    "savingsTips": [
+      "Activate Direct Store Savings: Click 'Activate Deal' above to unlock 20% OFF on Target automatically at checkout.",
+      "Check Multi-Item Bundles & Shipping Perks: Review Target's cart thresholds for automatic bundle discounts and free shipping offers."
+    ],
+    "howToApply": [
+      {
+        "step": 1,
+        "title": "Select Target Offer",
+        "description": "Click 'Get Code' or 'Activate Deal' on the top Target offer above."
+      },
+      {
+        "step": 2,
+        "title": "Shop Target",
+        "description": "Add your preferred Target products to your shopping cart."
+      },
+      {
+        "step": 3,
+        "title": "Apply at Checkout",
+        "description": "Proceed to checkout where eligible deal pricing applies automatically."
+      }
+    ],
+    "faqs": [
+      {
+        "question": "What is the best Target discount in December 2026?",
+        "answer": "You can save up to 20% OFF through Target's active December 2026 storewide promotions."
+      },
+      {
+        "question": "Are Target offers verified on PromoRegistry?",
+        "answer": "Yes, all Target coupons and direct partner deals are checked regularly for active checkout savings."
+      }
+    ]
+  },
+
+  "walmart": {
+    "slug": "walmart",
+    "aliases": [],
+    "brandName": "Walmart",
+    "category": "Everyday Essentials",
+    "h1": "Walmart Promo Codes, Verified Coupons & Deals (2026)",
+    "metaTitle": "20% OFF Walmart Promo Codes & Coupons (Dec 2026)",
+    "metaDescription": "Save up to 20% OFF on Walmart. Walmart verified promo codes, seasonal deals, and direct store savings.",
+    "keywords": [
+      "walmart promo code",
+      "walmart coupon code",
+      "walmart discount code",
+      "walmart coupons",
+      "walmart deals 2026"
+    ],
+    "ratingValue": 4.88,
+    "reviewCount": 650,
+    "overview": [
+      "Walmart verified promo codes, seasonal deals, and direct store savings.",
+      "Our verification team monitors Walmart offers in December 2026 so shoppers can claim active discounts, bundle markdowns, and direct checkout savings without expired codes."
+    ],
+    "savingsTips": [
+      "Activate Direct Store Savings: Click 'Activate Deal' above to unlock 20% OFF on Walmart automatically at checkout.",
+      "Check Multi-Item Bundles & Shipping Perks: Review Walmart's cart thresholds for automatic bundle discounts and free shipping offers."
+    ],
+    "howToApply": [
+      {
+        "step": 1,
+        "title": "Select Walmart Offer",
+        "description": "Click 'Get Code' or 'Activate Deal' on the top Walmart offer above."
+      },
+      {
+        "step": 2,
+        "title": "Shop Walmart",
+        "description": "Add your preferred Walmart products to your shopping cart."
+      },
+      {
+        "step": 3,
+        "title": "Apply at Checkout",
+        "description": "Proceed to checkout where eligible deal pricing applies automatically."
+      }
+    ],
+    "faqs": [
+      {
+        "question": "What is the best Walmart discount in December 2026?",
+        "answer": "You can save up to 20% OFF through Walmart's active December 2026 storewide promotions."
+      },
+      {
+        "question": "Are Walmart offers verified on PromoRegistry?",
+        "answer": "Yes, all Walmart coupons and direct partner deals are checked regularly for active checkout savings."
+      }
+    ]
+  },
+
+  "ebay": {
+    "slug": "ebay",
+    "aliases": [],
+    "brandName": "eBay",
+    "category": "Lifestyle & Media",
+    "h1": "eBay Promo Codes, Verified Coupons & Deals (2026)",
+    "metaTitle": "20% OFF eBay Promo Codes & Coupons (Dec 2026)",
+    "metaDescription": "Save up to 20% OFF on eBay. eBay verified promo codes, seasonal deals, and direct store savings.",
+    "keywords": [
+      "ebay promo code",
+      "ebay coupon code",
+      "ebay discount code",
+      "ebay coupons",
+      "ebay deals 2026"
+    ],
+    "ratingValue": 4.88,
+    "reviewCount": 650,
+    "overview": [
+      "eBay verified promo codes, seasonal deals, and direct store savings.",
+      "Our verification team monitors eBay offers in December 2026 so shoppers can claim active discounts, bundle markdowns, and direct checkout savings without expired codes."
+    ],
+    "savingsTips": [
+      "Activate Direct Store Savings: Click 'Activate Deal' above to unlock 20% OFF on eBay automatically at checkout.",
+      "Check Multi-Item Bundles & Shipping Perks: Review eBay's cart thresholds for automatic bundle discounts and free shipping offers."
+    ],
+    "howToApply": [
+      {
+        "step": 1,
+        "title": "Select eBay Offer",
+        "description": "Click 'Get Code' or 'Activate Deal' on the top eBay offer above."
+      },
+      {
+        "step": 2,
+        "title": "Shop eBay",
+        "description": "Add your preferred eBay products to your shopping cart."
+      },
+      {
+        "step": 3,
+        "title": "Apply at Checkout",
+        "description": "Proceed to checkout where eligible deal pricing applies automatically."
+      }
+    ],
+    "faqs": [
+      {
+        "question": "What is the best eBay discount in December 2026?",
+        "answer": "You can save up to 20% OFF through eBay's active December 2026 storewide promotions."
+      },
+      {
+        "question": "Are eBay offers verified on PromoRegistry?",
+        "answer": "Yes, all eBay coupons and direct partner deals are checked regularly for active checkout savings."
+      }
+    ]
   }
 };
 

@@ -15,6 +15,7 @@ interface DealsClientProps {
 export default function DealsClient({ store, coupons }: DealsClientProps) {
   const [activeCoupon, setActiveCoupon] = useState<Coupon | null>(null);
   const [todayLabel, setTodayLabel] = useState<string>("Today");
+  const seo = getBrandSeoData(store.slug);
 
   useEffect(() => {
     if (typeof window !== "undefined") {
@@ -198,6 +199,57 @@ export default function DealsClient({ store, coupons }: DealsClientProps) {
         </div>
         <span className={styles.secureBadge}>🔒 100% Tested Working</span>
       </section>
+
+      {/* Brand SEO Overview, Tips & FAQs (Improves Landing Page Quality Score & Organic SEO) */}
+      {seo && (
+        <section
+          style={{
+            marginTop: "28px",
+            background: "#ffffff",
+            border: "1px solid #e2e8f0",
+            borderRadius: "16px",
+            padding: "24px",
+            color: "#334155",
+            lineHeight: 1.65,
+          }}
+        >
+          <h2 style={{ fontSize: "1.15rem", fontWeight: 700, color: "#0f172a", marginBottom: "10px" }}>
+            About {seo.brandName} Promo Codes &amp; Verified Discounts
+          </h2>
+          {seo.overview.map((p, i) => (
+            <p key={i} style={{ fontSize: "0.93rem", marginBottom: "10px", color: "#475569" }}>
+              {p}
+            </p>
+          ))}
+
+          {seo.savingsTips.length > 0 && (
+            <div style={{ marginTop: "18px" }}>
+              <h3 style={{ fontSize: "1rem", fontWeight: 700, color: "#0f172a", marginBottom: "8px" }}>
+                How to Save More at {seo.brandName}
+              </h3>
+              <ul style={{ paddingLeft: "18px", margin: 0, fontSize: "0.9rem", color: "#475569" }}>
+                {seo.savingsTips.map((tip, i) => (
+                  <li key={i} style={{ marginBottom: "6px" }}>{tip}</li>
+                ))}
+              </ul>
+            </div>
+          )}
+
+          {seo.faqs.length > 0 && (
+            <div style={{ marginTop: "18px" }}>
+              <h3 style={{ fontSize: "1rem", fontWeight: 700, color: "#0f172a", marginBottom: "8px" }}>
+                {seo.brandName} Coupon FAQs
+              </h3>
+              {seo.faqs.map((faq, i) => (
+                <div key={i} style={{ marginBottom: "10px" }}>
+                  <div style={{ fontWeight: 600, fontSize: "0.92rem", color: "#0f172a" }}>{faq.question}</div>
+                  <div style={{ fontSize: "0.88rem", color: "#475569" }}>{faq.answer}</div>
+                </div>
+              ))}
+            </div>
+          )}
+        </section>
+      )}
 
       {/* Clean, Muted Disclosure */}
       <div

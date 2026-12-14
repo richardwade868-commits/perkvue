@@ -2949,19 +2949,34 @@ export const TRANSPARENT_LABS_STORE: Store = {
   description: "100% transparent, clinically dosed sports supplements, grass-fed whey protein isolate, BULK pre-workout, and creatine HMB—with zero artificial sweeteners or dyes.",
   rating: 4.92,
   reviews_count: 3120,
-  benefit: "15% Subscribe & Save + Core Bundles & Free US Shipping Over $99",
+  benefit: "10% Off Code TRAINER10 + 15% Off SUBSCRIBE15 & Free US Shipping Over $99",
   badge: "Verified Sports Nutrition Partner"
 };
 
 export const TRANSPARENT_LABS_COUPONS: Coupon[] = [
   {
     id: "tl-pv-1",
-    code: "",
-    discount: "15% OFF",
-    title: "Subscribe & Save 15% Off Recurring Supplement Orders",
-    description: "Select Subscribe & Save on any Transparent Labs protein, pre-workout, or creatine order for instant 15% savings—no promo code needed.",
+    code: "TRAINER10",
+    discount: "10% OFF",
+    title: "10% Off One-Time Purchases Sitewide (Verified Code)",
+    description: "Apply verified code TRAINER10 at checkout for 10% off one-time purchases on Grass-Fed Whey Isolate, BULK Pre-Workout, and Creatine HMB.",
     is_verified: true,
-    is_auto_applied: true,
+    is_auto_applied: false,
+    expiry_date: "2026-12-31",
+    affiliate_url: "https://clickm.me/H_-dL",
+    store: TRANSPARENT_LABS_STORE,
+    storeSlug: "transparent-labs",
+    storeName: "Transparent Labs",
+    uses_count: 3420
+  },
+  {
+    id: "tl-pv-2",
+    code: "SUBSCRIBE15",
+    discount: "15% OFF",
+    title: "15% Off Subscribe & Save Orders (Verified Code)",
+    description: "Select Subscribe & Save on any Transparent Labs supplement and apply code SUBSCRIBE15 at checkout for 15% off.",
+    is_verified: true,
+    is_auto_applied: false,
     expiry_date: "2026-12-31",
     affiliate_url: "https://clickm.me/H_-dL",
     store: TRANSPARENT_LABS_STORE,
@@ -2970,7 +2985,7 @@ export const TRANSPARENT_LABS_COUPONS: Coupon[] = [
     uses_count: 2840
   },
   {
-    id: "tl-pv-2",
+    id: "tl-pv-3",
     code: "",
     discount: "BUNDLE DEAL",
     title: "Protein + Creatine Core Bundle for $99.99 (+ Free US Shipping)",
@@ -2985,7 +3000,7 @@ export const TRANSPARENT_LABS_COUPONS: Coupon[] = [
     uses_count: 1960
   },
   {
-    id: "tl-pv-3",
+    id: "tl-pv-4",
     code: "",
     discount: "15% OFF",
     title: "15% Off for Military, Veterans & First Responders (GovX ID)",
@@ -2998,21 +3013,6 @@ export const TRANSPARENT_LABS_COUPONS: Coupon[] = [
     storeSlug: "transparent-labs",
     storeName: "Transparent Labs",
     uses_count: 1420
-  },
-  {
-    id: "tl-pv-4",
-    code: "",
-    discount: "40% OFF",
-    title: "Up to 40% Off Selected Supplements & Seasonal Stacks",
-    description: "Shop seasonal supplement markdowns and pre-built performance stacks directly on Transparent Labs.",
-    is_verified: true,
-    is_auto_applied: true,
-    expiry_date: "2026-12-31",
-    affiliate_url: "https://clickm.me/H_-dL",
-    store: TRANSPARENT_LABS_STORE,
-    storeSlug: "transparent-labs",
-    storeName: "Transparent Labs",
-    uses_count: 1180
   },
   {
     id: "tl-pv-5",

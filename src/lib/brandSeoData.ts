@@ -1094,8 +1094,8 @@ export const CAMPAIGN_BRAND_SEO_DATA: Record<string, BrandSeoEntry> = {
       "Every batch is third-party tested with published Certificates of Analysis. Browse verified Transparent Labs promo codes, subscription discounts, and bundle savings below."
     ],
     "savingsTips": [
-      "Subscribe & Save (15% Off): Activate recurring delivery on protein, pre-workout, and daily essentials to save 15% automatically.",
-      "Core Bundles ($99.99+): Pair Protein + Creatine Core Bundles to unlock built-in bundle pricing and qualify for free US shipping.",
+      "One-Time Purchase Code (TRAINER10): Apply verified code TRAINER10 at checkout for 10% off one-time orders.",
+      "Subscribe & Save (SUBSCRIBE15): Select Subscribe & Save and apply code SUBSCRIBE15 for 15% off recurring orders.",
       "Free USA Shipping Over $99: Orders over $99 ship free across the United States."
     ],
     "howToApply": [

@@ -125,7 +125,10 @@ export async function generateStaticParams() {
     { slug: "qidi3d" },
     { slug: "double-oak-essentials" },
     { slug: "doubleoakessentials" },
-    { slug: "double-oak-essentials-us" }
+    { slug: "double-oak-essentials-us" },
+    { slug: "transparent-labs" },
+    { slug: "transparent-labs-us" },
+    { slug: "transparentlabs" }
   ];
 }
 

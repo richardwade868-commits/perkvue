@@ -1067,6 +1067,507 @@ export const CAMPAIGN_BRAND_SEO_DATA: Record<string, BrandSeoEntry> = {
       }
     ]
   },
+
+  "transparent-labs": {
+    "slug": "transparent-labs",
+    "aliases": [
+      "transparent-labs-us",
+      "transparentlabs"
+    ],
+    "brandName": "Transparent Labs",
+    "category": "Sports Nutrition, Pre-Workout & Grass-Fed Protein",
+    "h1": "Transparent Labs Promo Codes, Verified Coupons & Supplement Deals",
+    "metaTitle": "15% Off Transparent Labs Promo Codes & Coupons (Dec 2026)",
+    "metaDescription": "Save up to 15% on Transparent Labs BULK Pre-Workout, 100% Grass-Fed Whey Isolate, and Creatine HMB. Verified promo codes & free US shipping over $99.",
+    "keywords": [
+      "transparent labs promo code",
+      "transparent labs coupon code",
+      "transparent labs discount code",
+      "transparent labs coupons",
+      "bulk pre workout discount",
+      "transparent labs whey coupon"
+    ],
+    "ratingValue": 4.91,
+    "reviewCount": 3120,
+    "overview": [
+      "Transparent Labs is a leading clean-label sports nutrition brand known for 100% formula transparency, clinically dosed ingredients, and zero artificial sweeteners, dyes, or fillers. Their flagship lineup includes 100% Grass-Fed Whey Protein Isolate, BULK and BULK Black Pre-Workouts, and StrengthSeries Creatine HMB.",
+      "Every batch is third-party tested with published Certificates of Analysis. Browse verified Transparent Labs promo codes, subscription discounts, and bundle savings below."
+    ],
+    "savingsTips": [
+      "Subscribe & Save (15% Off): Activate recurring delivery on protein, pre-workout, and daily essentials to save 15% automatically.",
+      "Core Bundles ($99.99+): Pair Protein + Creatine Core Bundles to unlock built-in bundle pricing and qualify for free US shipping.",
+      "Free USA Shipping Over $99: Orders over $99 ship free across the United States."
+    ],
+    "howToApply": [
+      {
+        "step": 1,
+        "title": "Copy Verified Promo Code",
+        "description": "Click 'Get Code' on the top Transparent Labs offer above to copy your discount code."
+      },
+      {
+        "step": 2,
+        "title": "Select Your Supplements",
+        "description": "Add Grass-Fed Whey Isolate, BULK Pre-Workout, or Creatine HMB to your cart."
+      },
+      {
+        "step": 3,
+        "title": "Apply at Checkout",
+        "description": "Paste the code in the 'Discount code or gift card' box at checkout and click Apply."
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Does Transparent Labs offer free US shipping?",
+        "answer": "Yes, Transparent Labs offers free standard USA shipping on all orders over $99."
+      },
+      {
+        "question": "Are Transparent Labs supplements third-party tested?",
+        "answer": "Yes, Transparent Labs publishes third-party lab test results and Certificates of Analysis for purity and potency."
+      }
+    ]
+  },
+
+  "vessi": {
+    "slug": "vessi",
+    "aliases": [
+      "vessi-us",
+      "vessi-shoes"
+    ],
+    "brandName": "Vessi",
+    "category": "100% Waterproof Footwear & All-Weather Sneakers",
+    "h1": "Vessi Promo Codes, Waterproof Sneaker Discounts & Deals",
+    "metaTitle": "Up to 25% Off Vessi Promo Codes & Waterproof Shoes (Dec 2026)",
+    "metaDescription": "Save up to 25% on Vessi 100% waterproof Dyma-tex sneakers, Weekend Chelseas, and Everyday Move shoes. Verified Vessi discount codes & free shipping offers.",
+    "keywords": [
+      "vessi promo code",
+      "vessi coupon code",
+      "vessi discount code",
+      "vessi waterproof shoes coupon",
+      "vessi shoes sale",
+      "vessi coupons"
+    ],
+    "ratingValue": 4.89,
+    "reviewCount": 2740,
+    "overview": [
+      "Vessi makes 100% waterproof, breathable knit sneakers powered by patented Dyma-tex technology—keeping feet completely dry through rain, puddles, and snow without sacrificing lightweight comfort.",
+      "From the Weekend Chelsea and Everyday Move to the Storm Burst, Vessi footwear is vegan, machine-washable, and built for year-round travel and city walking."
+    ],
+    "savingsTips": [
+      "Bundle & Multi-Pair Savings: Save up to 25% when bundling two pairs of Vessi sneakers or pairing shoes with waterproof socks.",
+      "Seasonal Sale Markdowns: Shop limited-edition colorways and seasonal drops at reduced prices.",
+      "Free Exchanges & Returns: Enjoy hassle-free size exchanges on unworn pairs."
+    ],
+    "howToApply": [
+      {
+        "step": 1,
+        "title": "Select a Vessi Offer",
+        "description": "Click 'Get Code' or 'Activate Deal' on the top Vessi offer above."
+      },
+      {
+        "step": 2,
+        "title": "Pick Your Waterproof Style",
+        "description": "Choose your size and colorway in Weekend, Everyday Move, or Chelsea styles."
+      },
+      {
+        "step": 3,
+        "title": "Apply at Checkout",
+        "description": "Enter your Vessi promo code at checkout or enjoy automatic bundle savings."
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Are Vessi shoes really 100% waterproof?",
+        "answer": "Yes, Vessi uses patented Dyma-tex knit membrane technology that blocks water from entering while letting heat and sweat escape."
+      },
+      {
+        "question": "Are Vessi sneakers vegan?",
+        "answer": "Yes, all Vessi footwear is 100% vegan and crafted without animal products."
+      }
+    ]
+  },
+
+  "boroux": {
+    "slug": "boroux",
+    "aliases": [
+      "boroux-water-filters",
+      "boroux-us"
+    ],
+    "brandName": "BOROUX",
+    "category": "Gravity Water Filtration & Legacy Filter Systems",
+    "h1": "BOROUX Promo Codes, Water Filter Discounts & System Deals",
+    "metaTitle": "Up to 20% Off BOROUX Water Filter Promo Codes (Dec 2026)",
+    "metaDescription": "Save on BOROUX Legacy stainless steel water filtration systems and Foundation Filters with verified BOROUX coupon codes & bundle deals.",
+    "keywords": [
+      "boroux promo code",
+      "boroux coupon code",
+      "boroux discount code",
+      "boroux water filter coupon",
+      "boroux legacy system deal"
+    ],
+    "ratingValue": 4.91,
+    "reviewCount": 890,
+    "overview": [
+      "BOROUX manufactures high-capacity stainless steel gravity water filtration systems and independently tested Foundation Filters engineered to reduce PFAS, chlorine, heavy metals, and microplastics.",
+      "With zero electricity required and durable 304 stainless steel chambers, BOROUX systems deliver clean drinking water for daily home use and emergency readiness."
+    ],
+    "savingsTips": [
+      "System + Filter Bundles: Bundling a Legacy Chamber with extra Foundation Filters lowers your cost per gallon.",
+      "Check Verified Partner Links: Activate our verified BOROUX partner deal for instant storewide markdowns."
+    ],
+    "howToApply": [
+      {
+        "step": 1,
+        "title": "Activate BOROUX Deal",
+        "description": "Click 'Get Code' or 'Activate Deal' above to open the official BOROUX store."
+      },
+      {
+        "step": 2,
+        "title": "Choose System or Filters",
+        "description": "Add the BOROUX Legacy System or Foundation Filter 2-pack to your cart."
+      },
+      {
+        "step": 3,
+        "title": "Checkout with Savings",
+        "description": "Apply your discount code at checkout or review automatic bundle markdowns."
+      }
+    ],
+    "faqs": [
+      {
+        "question": "What do BOROUX Foundation Filters remove?",
+        "answer": "BOROUX Foundation Filters are lab-tested to significantly reduce chlorine, PFAS, heavy metals, pharmaceuticals, and VOCs."
+      },
+      {
+        "question": "Do BOROUX filters fit other gravity chambers?",
+        "answer": "Yes, BOROUX Foundation Filters are compatible with standard countertop stainless steel gravity systems."
+      }
+    ]
+  },
+
+  "sungoldpower": {
+    "slug": "sungoldpower",
+    "aliases": [
+      "sun-gold-power",
+      "sungold-power"
+    ],
+    "brandName": "SunGoldPower",
+    "category": "Off-Grid Solar Kits, Hybrid Inverters & LiFePO4 Batteries",
+    "h1": "SunGoldPower Promo Codes, Solar Inverter Discounts & Kit Deals",
+    "metaTitle": "Up to 35% Off SunGoldPower Solar Kits & Codes (Dec 2026)",
+    "metaDescription": "Save up to 35% on SunGoldPower split-phase hybrid solar inverters, 48V LiFePO4 server rack batteries, and complete off-grid solar backup kits.",
+    "keywords": [
+      "sungoldpower promo code",
+      "sungoldpower coupon code",
+      "sungoldpower discount code",
+      "sungoldpower solar kit deal",
+      "sungoldpower inverter coupon"
+    ],
+    "ratingValue": 4.87,
+    "reviewCount": 1120,
+    "overview": [
+      "SunGoldPower supplies high-output split-phase hybrid inverters (10kW–18kW), UL-listed 48V LiFePO4 server rack batteries, and complete off-grid solar backup kits for homes, cabins, RVs, and workshops.",
+      "Compare verified SunGoldPower coupon codes and bundle deals below to save thousands on whole-home solar storage."
+    ],
+    "savingsTips": [
+      "All-in-One Solar Kits: Buying a pre-matched inverter + battery + solar panel bundle saves up to 35% vs individual parts.",
+      "Free Freight Shipping: Most complete solar kits qualify for free US mainland freight delivery."
+    ],
+    "howToApply": [
+      {
+        "step": 1,
+        "title": "Copy SunGoldPower Code",
+        "description": "Click 'Get Code' on the top SunGoldPower deal above."
+      },
+      {
+        "step": 2,
+        "title": "Select Inverter or Solar Kit",
+        "description": "Add your preferred hybrid inverter, LiFePO4 battery, or complete kit to cart."
+      },
+      {
+        "step": 3,
+        "title": "Apply Code in Cart",
+        "description": "Paste your promo code at checkout to confirm your instant savings."
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Do SunGoldPower inverters support split-phase 120V/240V?",
+        "answer": "Yes, SunGoldPower's 10kW–18kW hybrid models output standard US 120V/240V split-phase power."
+      },
+      {
+        "question": "What warranty does SunGoldPower include?",
+        "answer": "SunGoldPower inverters and LiFePO4 batteries include multi-year manufacturer warranties (typically 5–10 years depending on model)."
+      }
+    ]
+  },
+
+  "desktronic-pl": {
+    "slug": "desktronic-pl",
+    "aliases": [
+      "desktronic",
+      "desktronic-eu",
+      "desktronic-poland"
+    ],
+    "brandName": "Desktronic PL",
+    "category": "Ergonomic Standing Desks & Office Chairs (Poland / EU)",
+    "h1": "Desktronic PL Kody Rabatowe, Promocje na Biurka Elektryczne (2026)",
+    "metaTitle": "Desktronic PL Kody Rabatowe i Promocje - Biurka Elektryczne (Dec 2026)",
+    "metaDescription": "Sprawdź zweryfikowane kody rabatowe Desktronic PL na biurka regulowane HomePro, HomeOne i fotele ergonomiczne. Darmowa dostawa i rabaty do 25%.",
+    "keywords": [
+      "desktronic kod rabatowy",
+      "desktronic pl promocja",
+      "desktronic coupon code",
+      "biurko elektryczne desktronic rabat",
+      "desktronic discount code"
+    ],
+    "ratingValue": 4.92,
+    "reviewCount": 1580,
+    "overview": [
+      "Desktronic PL oferuje nowoczesne biurka elektryczne z regulacją wysokości (HomePro, HomeOne) oraz ergonomiczne fotele biurowe SitOne i SitPro z cichymi podwójnymi silnikami i 5-letnią gwarancją.",
+      "Skorzystaj ze sprawdzonych kodów rabatowych i sezonowych promocji Desktronic PL, aby zaoszczędzić przy urządzaniu domowego biura."
+    ],
+    "savingsTips": [
+      "Zestawy Biurko + Fotel: Zamawiając biurko regulowane razem z fotelem ergonomicznym oszczędzasz automatycznie w koszyku.",
+      "Darmowa Dostawa w Polsce: Desktronic oferuje szybką i bezpłatną wysyłkę kurierską na terenie Polski."
+    ],
+    "howToApply": [
+      {
+        "step": 1,
+        "title": "Skopiuj Kod Rabatowy",
+        "description": "Kliknij 'Pokaż Kod' powyżej, aby skopiować aktualny kod rabatowy Desktronic PL."
+      },
+      {
+        "step": 2,
+        "title": "Wybierz Biurko lub Fotel",
+        "description": "Dodaj wybrane biurko HomePro/HomeOne lub akcesoria do koszyka."
+      },
+      {
+        "step": 3,
+        "title": "Wpisz Kod w Koszyku",
+        "description": "Wklej kod rabatowy w polu kuponu podczas finalizacji zamówienia."
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Czy Desktronic PL oferuje darmową dostawę?",
+        "answer": "Tak, zamówienia w sklepie Desktronic PL wysyłane są bezpłatnie kurierem na terenie Polski."
+      },
+      {
+        "question": "Jaką gwarancję mają biurka Desktronic?",
+        "answer": "Biurka elektryczne Desktronic objęte są wieloletnią gwarancją producenta (do 5 lat)."
+      }
+    ]
+  },
+
+  "evolution-power-tools": {
+    "slug": "evolution-power-tools",
+    "aliases": [
+      "evolution",
+      "evolutionpowertools"
+    ],
+    "brandName": "Evolution Power Tools",
+    "category": "Multi-Material Chop Saws, Miter Saws & Metal Cutting Tools",
+    "h1": "Evolution Power Tools Promo Codes, Saw Discounts & Deals",
+    "metaTitle": "Evolution Power Tools Promo Codes & Saw Deals (Dec 2026)",
+    "metaDescription": "Save on Evolution multi-material miter saws, metal-cutting chop saws, and TCT blades with verified Evolution Power Tools discount codes.",
+    "keywords": [
+      "evolution power tools promo code",
+      "evolution power tools coupon code",
+      "evolution saw discount code",
+      "evolution chop saw coupon"
+    ],
+    "ratingValue": 4.88,
+    "reviewCount": 970,
+    "overview": [
+      "Evolution Power Tools engineers multi-material saws and TCT blades capable of cutting mild steel, aluminum, wood, and plastic with a single blade—producing cool, burr-free metal cuts with virtually no sparks.",
+      "Explore verified Evolution Power Tools promo codes, combo kits, and seasonal workshop markdowns below."
+    ],
+    "savingsTips": [
+      "Saw + Stand Bundles: Pair R255SMS+ sliding miter saws with folding stands for built-in bundle savings.",
+      "Multi-Material Blade Packs: Stock up on replacement TCT blades during workshop promo events."
+    ],
+    "howToApply": [
+      {
+        "step": 1,
+        "title": "Copy Evolution Offer",
+        "description": "Click 'Get Code' or 'Activate Deal' on the top Evolution Power Tools offer."
+      },
+      {
+        "step": 2,
+        "title": "Add Saws or Blades",
+        "description": "Select your miter saw, chop saw, or magnetic drill and add it to cart."
+      },
+      {
+        "step": 3,
+        "title": "Apply at Checkout",
+        "description": "Paste your promo code at checkout or review automatic bundle discounts."
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Can Evolution saws really cut steel and wood with one blade?",
+        "answer": "Yes, Evolution's RAGE multi-material TCT blades are designed to cut mild steel, aluminum, wood (even with nails), and plastic cleanly."
+      }
+    ]
+  },
+
+  "meaco": {
+    "slug": "meaco",
+    "aliases": [
+      "meaco-uk",
+      "meacouk"
+    ],
+    "brandName": "Meaco",
+    "category": "Award-Winning Dehumidifiers, Air Purifiers & Cooling Fans",
+    "h1": "Meaco Discount Codes, Dehumidifier Deals & Verified Offers",
+    "metaTitle": "Meaco Discount Codes & Arete Dehumidifier Deals (Dec 2026)",
+    "metaDescription": "Save on MeacoDry Arete One & Two dehumidifiers, MeacoFan air circulators, and HEPA filters with verified Meaco UK discount codes & 5-year warranty.",
+    "keywords": [
+      "meaco discount code",
+      "meaco promo code",
+      "meaco dehumidifier coupon",
+      "meaco arete deal",
+      "meaco voucher code"
+    ],
+    "ratingValue": 4.94,
+    "reviewCount": 2410,
+    "overview": [
+      "Meaco is a Which? Best Buy-winning UK specialist in low-energy dehumidifiers, HEPA air purifiers, and ultra-quiet cooling fans. Their MeacoDry Arete series tackles damp, condensation, and indoor laundry drying at pennies per hour.",
+      "Check our verified Meaco UK promo codes and direct store offers for 5-year warranty protection and fast UK delivery."
+    ],
+    "savingsTips": [
+      "5-Year Free Warranty Included: Buying direct from Meaco includes a 5-year parts and labour warranty on Arete models.",
+      "Free UK Next-Working-Day Delivery: Qualifying dehumidifier orders ship free across mainland UK."
+    ],
+    "howToApply": [
+      {
+        "step": 1,
+        "title": "Select Verified Meaco Offer",
+        "description": "Click 'Get Code' or 'Activate Deal' above to open the official Meaco store."
+      },
+      {
+        "step": 2,
+        "title": "Choose Dehumidifier Size",
+        "description": "Pick 10L, 12L, 20L, or 25L Arete models based on your home size."
+      },
+      {
+        "step": 3,
+        "title": "Checkout with Savings",
+        "description": "Paste any promo code at checkout or enjoy direct store pricing."
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Does Meaco include a 5-year warranty?",
+        "answer": "Yes, MeacoDry Arete dehumidifiers come with a free 5-year warranty when purchased directly."
+      }
+    ]
+  },
+
+  "waterdrop": {
+    "slug": "waterdrop",
+    "aliases": [
+      "waterdrop-filter",
+      "waterdropfilter"
+    ],
+    "brandName": "Waterdrop",
+    "category": "Tankless Reverse Osmosis Systems & Countertop Purifiers",
+    "h1": "Waterdrop Promo Codes, RO System Discounts & Filter Coupons",
+    "metaTitle": "Up to 30% Off Waterdrop Promo Codes & RO Filters (Dec 2026)",
+    "metaDescription": "Save up to 30% on Waterdrop tankless under-sink RO systems, countertop purifiers, and replacement filters with verified Waterdrop coupon codes.",
+    "keywords": [
+      "waterdrop promo code",
+      "waterdrop coupon code",
+      "waterdrop discount code",
+      "waterdrop ro system coupon",
+      "waterdrop filter discount"
+    ],
+    "ratingValue": 4.9,
+    "reviewCount": 2890,
+    "overview": [
+      "Waterdrop is a global leader in tankless under-sink reverse osmosis (RO) systems, UV countertop water purifiers, and refrigerator replacement filters—engineered for high flow rates, low waste-water ratios, and NSF/ANSI-certified contaminant reduction.",
+      "Browse verified Waterdrop promo codes and seasonal sale deals below to save on systems and multi-pack filter refills."
+    ],
+    "savingsTips": [
+      "Multi-Pack Replacement Filters: Buying 2-pack or 3-pack RO filter refills reduces annual maintenance cost by up to 25%.",
+      "Holiday Flash Sales: Seasonal Waterdrop events offer up to 30% off flagship G3P800 and K6 systems."
+    ],
+    "howToApply": [
+      {
+        "step": 1,
+        "title": "Copy Waterdrop Code",
+        "description": "Click 'Get Code' on the top Waterdrop offer above."
+      },
+      {
+        "step": 2,
+        "title": "Add RO System or Filters",
+        "description": "Choose your under-sink RO system, countertop dispenser, or filter pack."
+      },
+      {
+        "step": 3,
+        "title": "Apply at Checkout",
+        "description": "Enter the promo code in the discount field before completing payment."
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Are Waterdrop RO systems NSF certified?",
+        "answer": "Yes, flagship Waterdrop RO systems and filters carry NSF/ANSI certifications for TDS, PFAS, lead, and chlorine reduction."
+      }
+    ]
+  },
+
+  "silvercross": {
+    "slug": "silvercross",
+    "aliases": [
+      "silver-cross",
+      "silver-cross-us"
+    ],
+    "brandName": "Silver Cross",
+    "category": "Luxury Strollers, Prams & Travel Systems",
+    "h1": "Silver Cross Promo Codes, Stroller Discounts & Bundle Deals",
+    "metaTitle": "Silver Cross Promo Codes & Stroller Deals (Dec 2026)",
+    "metaDescription": "Save on Silver Cross Reef, Wave, and Dune luxury strollers, bassinets, and travel systems with verified Silver Cross offers & bundle savings.",
+    "keywords": [
+      "silver cross promo code",
+      "silver cross coupon code",
+      "silvercross discount code",
+      "silver cross stroller deal",
+      "silver cross wave coupon"
+    ],
+    "ratingValue": 4.93,
+    "reviewCount": 1340,
+    "overview": [
+      "Silver Cross has crafted heritage luxury prams, convertible double strollers, and compact travel strollers since 1877—combining precision engineering, sustainable woven fabrics, and effortless maneuverability.",
+      "Check verified Silver Cross travel system bundles and seasonal promotional offers below."
+    ],
+    "savingsTips": [
+      "Travel System Bundles: Bundling a Wave or Reef stroller with an infant car seat and bassinet unlocks built-in package savings.",
+      "Free US Ground Shipping: Qualifying stroller orders ship free across the contiguous United States."
+    ],
+    "howToApply": [
+      {
+        "step": 1,
+        "title": "Select Verified Silver Cross Offer",
+        "description": "Click 'Get Code' or 'Activate Deal' above to visit the official Silver Cross store."
+      },
+      {
+        "step": 2,
+        "title": "Pick Stroller or Travel Bundle",
+        "description": "Choose your Reef, Wave, Dune, or Jet stroller configuration."
+      },
+      {
+        "step": 3,
+        "title": "Apply at Checkout",
+        "description": "Enter any active promo code at checkout or review automatic bundle discounts."
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Does Silver Cross offer bundle discounts on travel systems?",
+        "answer": "Yes, complete stroller + bassinet + car seat bundles provide substantial savings compared to buying components individually."
+      }
+    ]
+  }
 };
 
 /**
